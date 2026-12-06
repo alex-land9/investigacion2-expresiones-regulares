@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Laboratorio de Expresiones Regulares</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header><h1>Laboratorio de Expresiones Regulares</h1><p>Validador en vivo y probador libre en JavaScript</p></header>
+<main>
+<div class="tabs">
+  <button id="t1" class="on" type="button">Validador de datos</button>
+  <button id="t2" type="button">Probador libre</button>
+</div>
+
+<section id="p1">
+  <div class="card" id="campos"></div>
+  <div class="card"><button class="act" type="button" id="btnTodo">Validar todo</button>
+  <div class="msg" id="resumen" style="margin-top:10px"></div></div>
+</section>
+
+<section id="p2" class="hide">
+  <div class="card">
+    <div class="row"><label for="pat">Expresión regular (sin las barras /)</label>
+    <input type="text" id="pat" value="\b[A-Z][a-záéíóúñ]+\b" autocomplete="off"></div>
+    <div class="row flags"><label>Banderas</label>
+      <label><input type="checkbox" value="g" checked> g (global)</label>
+      <label><input type="checkbox" value="i"> i (ignorar mayúsculas)</label>
+      <label><input type="checkbox" value="m"> m (multilínea)</label>
+      <label><input type="checkbox" value="s"> s (punto = salto)</label>
+      <label><input type="checkbox" value="u"> u (Unicode)</label>
+    </div>
+    <div class="row"><label for="txt">Texto de prueba</label>
+    <textarea id="txt">Alexander estudia en la Universidad Don Bosco, en Soyapango.
+Contacto: alex@udb.edu.sv | Tel: 7123-4567</textarea></div>
+    <div class="msg" id="err"></div>
+  </div>
+  <div class="card"><label>Coincidencias resaltadas (<span id="cnt">0</span>)</label>
+  <div class="out" id="res"></div>
+  <label style="margin-top:12px">Detalle</label><ul id="lista"></ul></div>
+</section>
+</main>
+<footer>Proyecto de Investigación Aplicada 2 · Escuela de Computación · Universidad Don Bosco</footer>
+
+<script src="js/app.js"></script>
+</body>
+</html>
